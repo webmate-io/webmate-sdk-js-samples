@@ -5,6 +5,8 @@ This repository contains examples of how to use the official [webmate TypeScript
 
 # Samples
 
+Use Node.js 20 or later to run the samples.
+
 Before running the tests, enter your webmate credentials in `credentials.ts`.
 
 To build the TypeScript tests located at `src/` run `npm run build`. This will create the according `.js` tests in the `test/` directory.
