@@ -27,7 +27,7 @@
     "webmate-sdk-js": "0.34.0"
   },
   "devDependencies": {
-    "@cucumber/cucumber": "7.0.0",
+    "@cucumber/cucumber": "7.3.2",
     "@types/chai": "4.2.11",
     "@types/jasmine": "3.6.6",
     "@types/jasminewd2": "2.0.8",
