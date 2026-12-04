@@ -39,7 +39,7 @@
     "gulp": "4.0.2",
     "gulp-typescript": "5.0.1",
     "jasmine": "3.6.4",
-    "jasmine-reporters": "2.3.2",
+    "jasmine-reporters": "2.5.2",
     "mocha": "10.8.2",
     "mochawesome": "8.1.1",
     "protractor": "7.0.0",
