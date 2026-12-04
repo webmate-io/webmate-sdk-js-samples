@@ -53,6 +53,9 @@
   "overrides": {
     "mocha": {
       "serialize-javascript": "7.1.4"
+    },
+    "webmate-sdk-js": {
+      "immutable": "$immutable"
     }
   }
 }
