@@ -41,7 +41,7 @@
     "jasmine": "3.6.4",
     "jasmine-reporters": "2.3.2",
     "mocha": "10.8.2",
-    "mochawesome": "2.3.1",
+    "mochawesome": "8.1.1",
     "protractor": "7.0.0",
     "selenium-webdriver": "4.0.0-alpha.7",
     "ts-node": "9.1.1",
