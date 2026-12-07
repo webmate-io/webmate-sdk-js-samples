@@ -3,51 +3,41 @@
 This repository contains examples of how to use the official [webmate TypeScript and JavaScript SDK](https://github.com/webmate-io/webmate-sdk-js).
 
 
-# Samples
+## Setup
 
-Use Node.js 20 or later to run the samples.
+Use Node.js 20 or later. From the repository root, install the locked dependencies.
 
-Before running the tests, enter your webmate credentials in `credentials.ts`.
+```bash
+npm ci
+```
 
-To build the TypeScript tests located at `src/` run `npm run build`. This will create the according `.js` tests in the `test/` directory.
+The live samples use the API key, project ID, and endpoints configured in
+[`src/credentials.ts`](src/credentials.ts). Set the credentials in your local
+checkout before running the live tests.
 
-To run all tests execute `npm run test`.
-Please note that running the tests will also build them automatically.
-It is also possible to run the tests individually as mentioned in the according description in the table.
+Run `npm run build` to compile the TypeScript examples from `src/` to `test/`.
+This build works with the placeholder credentials.
 
-<table border="1">
-    <tr>
-        <th>Test</th>
-        <th>Frameworks</th>
-    </tr>
-    <tr>
-        <td>
-            <a href="./src/cucumber/example-page.steps.ts">Example Page Steps</a>
-        </td>
-        <td>Cucumber, Selenium, JUnit</td>
-    </tr>
-    <tr>
-        <td>
-            <a href="./src/device-interaction.test.ts">Device Interaction Test</a>
-        </td>
-        <td>Mocha, Chai</td>
-    </tr>
-    <tr>
-        <td>
-            <a href="./src/selenium-test.test.ts">Selenium Test</a>
-        </td>
-        <td>WebdriverIO, Mocha, Chai</td>
-    </tr>
-    <tr>
-        <td>
-            <a href="./src/url-based-crossbrowser-test.test.ts">URL Based Crossbrowser Test</a>
-        </td>
-        <td>Mocha, Chai</td>
-    </tr>
-</table>
+## Samples
+
+`npm test` builds the examples and runs the Mocha, Cucumber, and Protractor
+suites against your webmate project. To run a specific suite, use the commands
+below from the repository root.
+
+| Sample | Frameworks | Command |
+| --- | --- | --- |
+| [Cucumber page example](src/cucumber/example-page.steps.ts) | Cucumber, WebdriverIO, Chai | `npm run cucumber-test` |
+| [Device interaction](src/device-interaction.test.ts) | Mocha, Chai | `npm run build && npm exec -- mocha --grep "Device Interaction Test"` |
+| [Selenium](src/selenium-test.test.ts) | WebdriverIO, Mocha, Chai | `npm run selenium-test` |
+| [URL-based cross-browser test](src/url-based-crossbrowser-test.test.ts) | Mocha, Chai | `npm run cb-test` |
+| [Legacy Protractor example](src/protractor/example-page-spec.ts) | Protractor, Jasmine | `npm run protractor-test` |
+
+The [Protractor project](https://github.com/angular/protractor) is archived.
+The legacy example's browser settings are in
+[`src/protractor/conf.ts`](src/protractor/conf.ts).
 
 
 ## webmate API
 
 Although, the SDK provides a number of features and convenience wrappers it doesn't exhaust the full potential of the webmate API.
-See the REST API [Swagger documentation](https://app.webmate.io/api/swagger) for a comprehensive summary of the webmate functionalities.
+See the REST API [Swagger documentation](https://app.webmate.io/swagger) for a comprehensive summary of the webmate functionalities.
