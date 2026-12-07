@@ -24,7 +24,7 @@
   "dependencies": {
     "immutable": "3.8.4",
     "rxjs": "6.6.6",
-    "webmate-sdk-js": "0.34.0"
+    "webmate-sdk-js": "0.35.0"
   },
   "devDependencies": {
     "@cucumber/cucumber": "7.3.2",
@@ -57,9 +57,6 @@
     },
     "mocha": {
       "serialize-javascript": "7.1.4"
-    },
-    "webmate-sdk-js": {
-      "immutable": "$immutable"
     }
   }
 }
